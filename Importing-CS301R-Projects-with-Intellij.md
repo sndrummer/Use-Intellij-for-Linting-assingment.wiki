@@ -15,7 +15,7 @@ That way you don't conflict with eclipse cancer.
 
 ## Step 2
 Open project,
-* Go to file->project structure->modules
+* Go to **file->project structure->modules**
 * Change source folder from **src** to **src\main\java**
 * Then change the test folder to **src\test\java**
 
