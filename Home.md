@@ -40,8 +40,8 @@ Then import changes when prompted
 ### Step 3
 * Make sure everything is set to Java 8 (1.8) or whatever version you're using. 
 * Verify project structure by going to **file->project structure->modules**
-* Change source folder from **src** to **src\main\java**
-* Then change the test folder to **src\test\java**
+* Make sure source folder is changed from **src** to **src\main\java**
+* And the test folder is **src\test\java**
 
 ![src](https://raw.githubusercontent.com/sndrummer/Use-Intellij-for-Linting-assingment/master/src.PNG)
 
