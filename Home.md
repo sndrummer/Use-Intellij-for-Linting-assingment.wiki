@@ -41,5 +41,7 @@ Make sure everything is set to Java 8 (1.8) or whatever version you're using.
 * Now make sure the java target bytecode matches what you are using:
 **Settings->Build, Execution, Deployment ->Java compiler** then set target bytecode version to 8
 
+![bc](https://raw.githubusercontent.com/sndrummer/Use-Intellij-for-Linting-assingment/master/bytecode.PNG)
+
 ### Step 5
 * Invalidate caches and restart if necessary.
