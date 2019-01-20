@@ -19,6 +19,7 @@ Open project with Intellij,
 * Change source folder from **src** to **src\main\java**
 * Then change the test folder to **src\test\java**
 
+![src](https://raw.githubusercontent.com/sndrummer/Use-Intellij-for-Linting-assingment/master/src.PNG)
 
 ## Step 3
 Make sure everything is set to Java 8 (1.8) or whatever version you're using. 
