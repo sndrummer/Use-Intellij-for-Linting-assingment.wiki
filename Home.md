@@ -11,23 +11,19 @@ Make changes to the .gitignore by adding:
 .project
 *.iml
 /target/
+pom.xml
 ```
-That way you don't conflict with eclipse cancer. 
+That way you don't conflict with eclipse cancer.
+Still may have to import files into eclipse once finished to make sure everything works.
 
 ### Step 2
 Open project with Intellij,
-* Go to **file->project structure->modules**
-* Change source folder from **src** to **src\main\java**
-* Then change the test folder to **src\test\java**
-
-![src](https://raw.githubusercontent.com/sndrummer/Use-Intellij-for-Linting-assingment/master/src.PNG)
-
-### Step 3
-Make sure everything is set to Java 8 (1.8) or whatever version you're using. 
-* Change pom file's plugin section to:
+* Change pom file's **build** section to:
 ```
-       <plugins>
-           <plugin>
+    <build>
+        <sourceDirectory>src/main/java</sourceDirectory>
+        <plugins>
+            <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.8.0</version>
@@ -37,7 +33,18 @@ Make sure everything is set to Java 8 (1.8) or whatever version you're using.
                 </configuration>
             </plugin>
         </plugins>
+    </build>
 ```    
+
+### Step 3
+* Make sure everything is set to Java 8 (1.8) or whatever version you're using. 
+* Verify project structure by going to **file->project structure->modules**
+* Change source folder from **src** to **src\main\java**
+* Then change the test folder to **src\test\java**
+
+![src](https://raw.githubusercontent.com/sndrummer/Use-Intellij-for-Linting-assingment/master/src.PNG)
+
+
 ### Step 4
 * Now make sure the java target bytecode matches what you are using:
 **Settings->Build, Execution, Deployment->Compiler->Java compiler** then set target bytecode version to 8
