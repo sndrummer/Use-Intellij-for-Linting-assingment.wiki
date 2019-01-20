@@ -2,7 +2,7 @@
 ## Linter
 **Disclaimer**: *Intellij does not have AST View plugin for the ui but all the org.eclipse.jdt.core.dom.ASTNode packages work fine when importing into Intellij. [PsiViewer](https://plugins.jetbrains.com/plugin/227-psiviewer) plugin for Intellij is pretty dang close to AST view and will give you a good visualization. The differences in DOM tree structure can be easily found while you're debugging. 
 
-## Step 1
+### Step 1
 Make changes to the .gitignore by adding: 
 ```
 .idea/
@@ -14,15 +14,15 @@ Make changes to the .gitignore by adding:
 ```
 That way you don't conflict with eclipse cancer. 
 
-## Step 2
+### Step 2
 Open project with Intellij,
 * Go to **file->project structure->modules**
 * Change source folder from **src** to **src\main\java**
 * Then change the test folder to **src\test\java**
 
-![src](https://raw.githubusercontent.com/sndrummer/Use-Intellij-for-Linting-assingment/master/src.PNG)
+![src](https://github.com/sndrummer/Use-Intellij-for-Linting-assingment.git/master/src.PNG)
 
-## Step 3
+### Step 3
 Make sure everything is set to Java 8 (1.8) or whatever version you're using. 
 * Change pom file's plugin section to:
 ```
@@ -37,9 +37,9 @@ Make sure everything is set to Java 8 (1.8) or whatever version you're using.
             </plugin>
         </plugins>
 ```    
-## Step 4
+### Step 4
 * Now make sure the java target bytecode matches what you are using:
 **Settings->Build, Execution, Deployment ->Java compiler** then set target bytecode version to 8
 
-## Step 5
+### Step 5
 * Invalidate caches and restart if necessary.
