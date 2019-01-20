@@ -1,4 +1,5 @@
-# Linter
+# Editing Importing CS301R Projects with Intellij
+## Linter
 **Disclaimer**: *Intellij does not have AST View plugin for the ui but all the org.eclipse.jdt.core.dom.ASTNode packages work fine when importing into Intellij. [PsiViewer](https://plugins.jetbrains.com/plugin/227-psiviewer) plugin for Intellij is pretty dang close to AST view and will give you a good visualization. The differences in DOM tree structure can be easily found while you're debugging. 
 
 ## Step 1
