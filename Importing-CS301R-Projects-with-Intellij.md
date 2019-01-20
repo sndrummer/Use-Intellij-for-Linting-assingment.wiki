@@ -40,4 +40,4 @@ Make sure everything is set to Java 8 (1.8) or whatever version you're using.
 **Settings->Build, Execution, Deployment ->Java compiler** then set target bytecode version to 8
 
 ## Step 5
-* Invalidate caches and restart if necessary. Worked for me. Get thee hence eclipse. Jk I have ocd.
+* Invalidate caches and restart if necessary.
