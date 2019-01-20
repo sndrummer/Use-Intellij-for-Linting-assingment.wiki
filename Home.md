@@ -35,6 +35,7 @@ Open project with Intellij,
         </plugins>
     </build>
 ```    
+Then import changes when prompted
 
 ### Step 3
 * Make sure everything is set to Java 8 (1.8) or whatever version you're using. 
