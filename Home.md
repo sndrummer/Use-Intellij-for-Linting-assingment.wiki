@@ -11,7 +11,6 @@ Make changes to the .gitignore by adding:
 .project
 *.iml
 /target/
-pom.xml
 ```
 That way you don't conflict with eclipse cancer.
 Still may have to import files into eclipse once finished to make sure everything works.
